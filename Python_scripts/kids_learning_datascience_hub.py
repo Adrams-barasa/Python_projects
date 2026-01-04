@@ -53,7 +53,7 @@ if answer.lower() == "assist to make smarter decisions":
 else:
     print("incorrect. The right answer is assist to make smarter decisions")
     
-print("You got " + str(score) +" of five questions correct: " + str(round((score / 6)*100)) +"%")
+print("You got " + str(score) +" of six questions correct: " + str(round((score / 6)*100)) +"%")
 
 
 
